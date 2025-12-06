@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hugo Hernandez – Resume</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans transition-colors duration-300">
+
+  <!-- Dark Mode Toggle Button -->
+  <div class="fixed top-4 right-4 z-50">
+    <button id="darkToggle" class="w-10 h-10 flex items-center justify-center bg-gray-200 dark:bg-gray-700 rounded-full shadow hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-300">
+      <span id="darkIcon" class="text-gray-800 dark:text-gray-200 text-lg">🌙</span>
+    </button>
+  </div>
+
+  <!-- Container -->
+  <div class="max-w-4xl mx-auto p-6 bg-white dark:bg-gray-900 shadow-lg rounded-lg mt-10 transition-colors duration-300">
+
+    <!-- Header -->
+    <header class="text-center mb-8">
+      <h1 class="text-4xl font-bold text-gray-900 dark:text-gray-100">Hugo Hernandez</h1>
+      <p class="text-gray-600 dark:text-gray-300 mt-2">Full-Stack Developer & Cybersecurity Enthusiast</p>
+      <div class="flex justify-center space-x-4 mt-2 text-blue-600 dark:text-blue-400">
+        <a href="mailto:hugo@example.com" class="hover:underline">Email</a>
+        <a href="https://github.com/hugoh" target="_blank" class="hover:underline">GitHub</a>
+        <a href="https://linkedin.com/in/hugoh" target="_blank" class="hover:underline">LinkedIn</a>
+      </div>
+    </header>
+
+    <!-- Summary -->
+    <section class="mb-6">
+      <h2 class="text-2xl font-semibold border-b-2 border-gray-300 dark:border-gray-700 pb-1 mb-2 text-gray-900 dark:text-gray-100">Summary</h2>
+      <p class="text-gray-800 dark:text-gray-300">
+        Full-stack web developer with strong cybersecurity knowledge. Experienced in building responsive web applications, implementing secure code practices, and protecting systems against vulnerabilities. Passionate about creating functional, user-friendly, and secure digital experiences.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section class="mb-6">
+      <h2 class="text-2xl font-semibold border-b-2 border-gray-300 dark:border-gray-700 pb-1 mb-2 text-gray-900 dark:text-gray-100">Skills</h2>
+      <div class="grid grid-cols-2 gap-6">
+        <div>
+          <h3 class="font-semibold mb-1 text-gray-900 dark:text-gray-100">Web Development</h3>
+          <ul class="list-disc list-inside text-gray-700 dark:text-gray-300">
+            <li class="transition transform hover:scale-105 hover:text-blue-500 dark:hover:text-blue-300 cursor-default">HTML5, CSS3, JavaScript, Tailwind CSS, React</li>
+            <li class="transition transform hover:scale-105 hover:text-blue-500 dark:hover:text-blue-300 cursor-default">Node.js, Express, Python, Django</li>
+            <li class="transition transform hover:scale-105 hover:text-blue-500 dark:hover:text-blue-300 cursor-default">REST APIs, AJAX, Git, GitHub</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold mb-1 text-gray-900 dark:text-gray-100">Cybersecurity</h3>
+          <ul class="list-disc list-inside text-gray-700 dark:text-gray-300">
+            <li class="transition transform hover:scale-105 hover:text-green-500 dark:hover:text-green-300 cursor-default">Network fundamentals, TCP/IP, DNS, VPNs</li>
+            <li class="transition transform hover:scale-105 hover:text-green-500 dark:hover:text-green-300 cursor-default">Vulnerability scanning & penetration testing</li>
+            <li class="transition transform hover:scale-105 hover:text-green-500 dark:hover:text-green-300 cursor-default">Hashing, encryption, secure authentication</li>
+            <li class="transition transform hover:scale-105 hover:text-green-500 dark:hover:text-green-300 cursor-default">OWASP best practices, HTTPS, input validation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="mb-6">
+      <h2 class="text-2xl font-semibold border-b-2 border-gray-300 dark:border-gray-700 pb-1 mb-4 text-gray-900 dark:text-gray-100">Projects</h2>
+
+      <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2">
+
+        <!-- Project Card 1 -->
+        <a href="#" target="_blank" class="block bg-gray-100 dark:bg-gray-800 rounded-lg shadow hover:shadow-lg transform hover:scale-105 transition-transform duration-300 p-4">
+          <img src="project1.png" alt="Project 1 screenshot" class="rounded-md mb-3 w-full h-40 object-cover">
+          <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-1">Project 1 Title</h3>
+          <p class="text-gray-700 dark:text-gray-300 text-sm">Short description of Project 1 goes here.</p>
+        </a>
+
+        <!-- Project Card 2 -->
+        <a href="#" target="_blank" class="block bg-gray-100 dark:bg-gray-800 rounded-lg shadow hover:shadow-lg transform hover:scale-105 transition-transform duration-300 p-4">
+          <img src="project2.png" alt="Project 2 screenshot" class="rounded-md mb-3 w-full h-40 object-cover">
+          <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-1">Project 2 Title</h3>
+          <p class="text-gray-700 dark:text-gray-300 text-sm">Short description of Project 2 goes here.</p>
+        </a>
+
+        <!-- Project Card 3 -->
+        <a href="#" target="_blank" class="block bg-gray-100 dark:bg-gray-800 rounded-lg shadow hover:shadow-lg transform hover:scale-105 transition-transform duration-300 p-4">
+          <img src="project3.png" alt="Project 3 screenshot" class="rounded-md mb-3 w-full h-40 object-cover">
+          <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-1">Project 3 Title</h3>
+          <p class="text-gray-700 dark:text-gray-300 text-sm">Short description of Project 3 goes here.</p>
+        </a>
+
+        <!-- Project Card 4 -->
+        <a href="#" target="_blank" class="block bg-gray-100 dark:bg-gray-800 rounded-lg shadow hover:shadow-lg transform hover:scale-105 transition-transform duration-300 p-4">
+          <img src="project4.png" alt="Project 4 screenshot" class="rounded-md mb-3 w-full h-40 object-cover">
+          <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-1">Project 4 Title</h3>
+          <p class="text-gray-700 dark:text-gray-300 text-sm">Short description of Project 4 goes here.</p>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="mb-6">
+      <h2 class="text-2xl font-semibold border-b-2 border-gray-300 dark:border-gray-700 pb-1 mb-2 text-gray-900 dark:text-gray-100">Education & Certifications</h2>
+      <ul class="list-disc list-inside text-gray-700 dark:text-gray-300 ml-4">
+        <li class="transition transform hover:scale-105 hover:text-purple-500 dark:hover:text-purple-300 cursor-default">CompTIA Network+ (in progress / completed)</li>
+        <li class="transition transform hover:scale-105 hover:text-purple-500 dark:hover:text-purple-300 cursor-default">Cybersecurity Bootcamp / Online Courses</li>
+        <li class="transition transform hover:scale-105 hover:text-purple-500 dark:hover:text-purple-300 cursor-default">[Any relevant degree or coursework]</li>
+      </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center mt-6 text-gray-500 dark:text-gray-400 text-sm">
+      © 2025 Hugo Hernandez. All rights reserved.
+    </footer>
+
+  </div>
+
+  <!-- Dark Mode Script -->
+  <script>
+    const toggle = document.getElementById('darkToggle');
+    const icon = document.getElementById('darkIcon');
+
+    toggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      icon.textContent = document.documentElement.classList.contains('dark') ? '☀️' : '🌙';
+    });
+  </script>
+
+</body>
+</html>
